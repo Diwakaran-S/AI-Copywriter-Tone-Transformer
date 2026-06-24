@@ -1,0 +1,18 @@
+# Environment credentials
+.env
+
+# Local database file
+database/history.db
+
+# Python Cache files
+__pycache__/
+core/__pycache__/
+pages/__pycache__/
+exports/__pycache__/
+*/__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+.streamlit/

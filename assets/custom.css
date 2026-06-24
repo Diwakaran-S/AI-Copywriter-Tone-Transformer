@@ -1,0 +1,156 @@
+/* Assets/custom.css - Custom stylesheet for Premium SaaS styling */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+/* Global Style Overrides */
+html, body, [data-testid="stAppViewContainer"] {
+    font-family: 'Outfit', sans-serif !important;
+    background-color: #0A0D14 !important;
+    color: #E2E8F0 !important;
+}
+
+/* Sidebar Customization */
+[data-testid="stSidebar"] {
+    background-color: #0D111A !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Text Gradient for Primary Headers */
+.gradient-text {
+    background: linear-gradient(135deg, #A855F7 0%, #6366F1 50%, #3B82F6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.gradient-text-sec {
+    background: linear-gradient(135deg, #F472B6 0%, #A855F7 50%, #6366F1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.07) !important;
+    border-radius: 16px !important;
+    padding: 24px !important;
+    margin-bottom: 20px !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    transition: all 0.3s ease-in-out !important;
+}
+
+.glass-card:hover {
+    border-color: rgba(124, 58, 237, 0.3) !important;
+    box-shadow: 0 8px 32px 0 rgba(124, 58, 237, 0.1) !important;
+    transform: translateY(-2px);
+}
+
+/* Metric Display Overrides */
+[data-testid="stMetricValue"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    color: #FFFFFF !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-family: 'Outfit', sans-serif !important;
+    color: #94A3B8 !important;
+    font-size: 14px !important;
+}
+
+/* Tab styling overrides */
+button[data-baseweb="tab"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 15px !important;
+    color: #94A3B8 !important;
+    background-color: transparent !important;
+    border: none !important;
+    padding: 10px 16px !important;
+    transition: all 0.2s ease !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #C084FC !important;
+    border-bottom: 2px solid #A855F7 !important;
+    font-weight: 600 !important;
+}
+
+/* Button Customizations */
+div.stButton > button:first-child {
+    background: linear-gradient(135deg, #7C3AED 0%, #4F46E5 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    font-family: 'Outfit', sans-serif !important;
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.3) !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+div.stButton > button:first-child:hover {
+    background: linear-gradient(135deg, #6D28D9 0%, #4338CA 100%) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45) !important;
+}
+
+/* Secondary/Download Buttons */
+div.stDownloadButton > button:first-child {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #E2E8F0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 8px 18px !important;
+    font-weight: 500 !important;
+    font-family: 'Outfit', sans-serif !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+div.stDownloadButton > button:first-child:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: #A855F7 !important;
+    color: #FFFFFF !important;
+}
+
+/* Input Fields overrides */
+div[data-baseweb="input"], div[data-baseweb="textarea"] {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 8px !important;
+    color: #E2E8F0 !important;
+}
+
+div[data-baseweb="input"]:focus-within, div[data-baseweb="textarea"]:focus-within {
+    border-color: #A855F7 !important;
+}
+
+/* Custom styled badge for scores */
+.score-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 6px;
+}
+.score-high {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: #10B981;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+.score-medium {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: #F59E0B;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+.score-low {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: #EF4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
